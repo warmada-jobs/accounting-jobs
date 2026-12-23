@@ -1,10 +1,10 @@
 # US Accounting & Actuarial Jobs
 
-Open accounting and actuarial roles at US employers: 203 accounting and actuarial roles at 128 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=accounting).** Last updated 2026-12-23.
+Open accounting and actuarial roles at US employers: 199 accounting and actuarial roles at 125 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=accounting).** Last updated 2026-12-23.
 
-All 203 are listed below. Browse the newest on [warmada.com/jobs/accounting](https://warmada.com/jobs/accounting?utm_source=github&utm_medium=list&utm_campaign=accounting).
+All 199 are listed below. Browse the newest on [warmada.com/jobs/accounting](https://warmada.com/jobs/accounting?utm_source=github&utm_medium=list&utm_campaign=accounting).
 
-**By city:** New York (27) · San Francisco (29) · Seattle (1) · Boston (3) · Austin (9) · Chicago (3) · Los Angeles (2) · Denver (1) · Washington, DC (2) · Atlanta (11) · Dallas (9) · Houston (2) · Philadelphia (1) · Remote (22) · Elsewhere in the US (81)
+**By city:** New York (27) · San Francisco (29) · Seattle (1) · Boston (3) · Austin (8) · Chicago (3) · Los Angeles (2) · Denver (1) · Washington, DC (2) · Atlanta (10) · Dallas (9) · Houston (2) · Philadelphia (1) · Remote (22) · Elsewhere in the US (79)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, Eightfold, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match accounting and actuarial, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -90,7 +90,7 @@ A bad listing? Email hello@warmada.com with the link.
 | RapDev | Accounting Manager | Boston | Dec 15 | [Apply](https://jobs.ashbyhq.com/rapdev/85d977e3-cb37-4e24-b16b-64eea91c4aea) · [Find the hiring manager](https://warmada.com/job/rapdev-accounting-manager-9b75d6b7-5dfe-4370-9ecf-c7f09e815e96?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Hasbro](https://warmada.com/companies/hasbro?utm_source=github&utm_medium=list&utm_campaign=accounting) | Internal Auditor | Boston, Massachusetts, United States | Dec 10 | [Apply](https://job-boards.greenhouse.io/hasbro/jobs/4538943009) · [Find the hiring manager](https://warmada.com/job/hasbro-internal-auditor-b9b7d463-59d3-480c-a11b-532daadce961?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
-## Austin (9)
+## Austin (8)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Ownwell](https://warmada.com/companies/ownwell?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant | Austin, TX | Dec 11 | [Apply](https://job-boards.greenhouse.io/ownwell/jobs/4735903006) · [Find the hiring manager](https://warmada.com/job/ownwell-senior-accountant-fa390786-83ce-4521-9055-0e08dbd0ade6?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Bridgepoint Consulting](https://warmada.com/companies/bridgepoint-consulting?utm_source=github&utm_medium=list&utm_campaign=accounting) | Manager, Technical Accounting | Austin, Texas | Dec 10 | [Apply](https://jobs.ashbyhq.com/bridgepoint-consulting/d6e6c60e-1483-400e-8560-ab09d82dec5a) · [Find the hiring manager](https://warmada.com/job/bridgepoint-consulting-manager-technical-accounting-f686c3e0-acf4-4825-9309-3cb3f00a16c3?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Bridgepoint Consulting](https://warmada.com/companies/bridgepoint-consulting?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Manager, Technical Accounting | Austin, Texas | Dec 10 | [Apply](https://jobs.ashbyhq.com/bridgepoint-consulting/5b8c3885-0f9d-4901-ade6-b8dde449dff5) · [Find the hiring manager](https://warmada.com/job/bridgepoint-consulting-senior-manager-technical-accounting-338c7008-a3e4-4464-a1b6-ace2bfe8f887?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Hippo](https://warmada.com/companies/hippo?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Manager, Pricing Actuary | Austin, Texas, United States; Dallas, Texas, United States; Morristown, New Jersey, United States; San Jose, California, United States | Dec 9 | [Apply](https://boards.greenhouse.io/hippo70/jobs/8974829002?gh_jid=8974829002) · [Find the hiring manager](https://warmada.com/job/hippo-senior-manager-pricing-actuary-a4bf8570-d643-48ca-89cf-5b9196a7a2b7?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
 ## Chicago (3)
 
@@ -132,7 +131,7 @@ A bad listing? Email hello@warmada.com with the link.
 | CSCI Consulting | Senior Accountant - General Ledger SME | Hybrid; Washington, DC | Dec 21 | [Apply](https://job-boards.greenhouse.io/csciconsulting/jobs/5517065008) · [Find the hiring manager](https://warmada.com/job/csci-consulting-senior-accountant-general-ledger-sme-15ce7a1f-419f-46d9-a348-01b84732c019?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Kearney](https://warmada.com/companies/kearney?utm_source=github&utm_medium=list&utm_campaign=accounting) | Kearney Senior Accountant, Government Accounting | Washington DC | Dec 15 | [Apply](https://kearney.wd504.myworkdayjobs.com/External/job/Washington-DC/Kearney-Senior-Accountant--Government-Accounting_JR100744) · [Find the hiring manager](https://warmada.com/job/kearney-kearney-senior-accountant-government-accounting-797bf416-41ed-4d27-9b4d-29a57d7c26a2?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
-## Atlanta (11)
+## Atlanta (10)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -146,7 +145,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Salesloft](https://warmada.com/companies/salesloft?utm_source=github&utm_medium=list&utm_campaign=accounting) | Director, Revenue Accounting | Atlanta, Georgia | Dec 15 | [Apply](https://www.salesloft.com/company/careers?gh_jid=8488994) · [Find the hiring manager](https://warmada.com/job/salesloft-director-revenue-accounting-79523b64-bca8-458e-8b23-cea9aba67145?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Pathstone](https://warmada.com/companies/pathstone?utm_source=github&utm_medium=list&utm_campaign=accounting) | Associate Director, Client Relationship Management &amp; Accounting | Atlanta, GA | Dec 14 | [Apply](https://job-boards.greenhouse.io/pathstone/jobs/4731467006) · [Find the hiring manager](https://warmada.com/job/pathstone-associate-director-client-relationship-management-and-accounting-cce721b7-b815-4c13-b80c-804223814169?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | Frazier &amp; Deeter | Assurance Senior Associate | Atlanta, Georgia, United States | Dec 11 | [Apply](https://job-boards.greenhouse.io/frazierdeeter/jobs/8232700003) · [Find the hiring manager](https://warmada.com/job/frazier-and-deeter-assurance-senior-associate-ace98b09-ff24-4b0e-b143-69278fe3587d?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Roofstock](https://warmada.com/companies/roofstock?utm_source=github&utm_medium=list&utm_campaign=accounting) | Property Accountant | Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States | Dec 9 | [Apply](https://job-boards.greenhouse.io/roofstock/jobs/8976462002) · [Find the hiring manager](https://warmada.com/job/roofstock-property-accountant-5393fede-1fb3-4382-a094-4cc8e78208f1?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
 ## Dallas (9)
 
@@ -202,7 +200,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Collective](https://warmada.com/companies/collective?utm_source=github&utm_medium=list&utm_campaign=accounting) | Accounting Advisor | United States | Dec 9 | [Apply](https://jobs.ashbyhq.com/collective/ff285c28-960d-4f99-a798-5c86d65ee9a9) · [Find the hiring manager](https://warmada.com/job/collective-accounting-advisor-d7081d1c-89ab-4a9c-b3c8-bc8f3a553ffb?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | Oneleet | Senior Accountant | United States | Dec 9 | [Apply](https://jobs.ashbyhq.com/oneleet/888688ea-3b8d-4a07-9d14-569a9831175c) · [Find the hiring manager](https://warmada.com/job/oneleet-senior-accountant-b1d7983c-b2d6-49a4-adfe-2bff463c470d?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
-## Elsewhere in the US (81)
+## Elsewhere in the US (79)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -285,5 +283,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Agility Robotics](https://warmada.com/companies/agility-robotics?utm_source=github&utm_medium=list&utm_campaign=accounting) | Principal Accounting Strategy &amp; Reporting | Hybrid- Fremont, CA | Dec 9 | [Apply](https://www.agilityrobotics.com/about/job-post?gh_jid=6285295004) · [Find the hiring manager](https://warmada.com/job/agility-robotics-principal-accounting-strategy-and-reporting-8f22f65e-0ec8-484d-acbf-bd4d90420632?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [May Mobility](https://warmada.com/companies/may-mobility?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant | Ann Arbor, MI - Hybrid | Dec 9 | [Apply](https://job-boards.greenhouse.io/maymobility/jobs/8979477002) · [Find the hiring manager](https://warmada.com/job/may-mobility-senior-accountant-37e66248-f34d-4d0b-9a22-bb47ddfdbf24?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant, Financial Reporting | Menlo Park, CA | Dec 9 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8469602?t=gh_src=&gh_jid=8469602) · [Find the hiring manager](https://warmada.com/job/robinhood-senior-accountant-financial-reporting-3b5b9e64-7b2e-4e4c-989f-fd68b60efaec?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Clinton Foundation](https://warmada.com/companies/clinton-foundation?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant | Little Rock, Arkansas | Dec 9 | [Apply](https://www.clintonfoundation.org/careers/apply/?gh_jid=8229780003) · [Find the hiring manager](https://warmada.com/job/clinton-foundation-senior-accountant-dd8335fd-cff1-4d7d-9aca-d15702fad138?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Mullins Mechanical](https://warmada.com/companies/mullins-mechanical?utm_source=github&utm_medium=list&utm_campaign=accounting) | Compliance Specialist -Construction Business Tax and Financial \@ Mullins Mechanical | Carrollton, GA | Dec 9 | [Apply](https://mullins-mechanical.com/careers/?gh_jid=5506501008) · [Find the hiring manager](https://warmada.com/job/mullins-mechanical-compliance-specialist-construction-business-tax-and-financial-1ccfc3ca-4159-4a7d-b51f-2617a111e7c8?utm_source=github&utm_medium=list&utm_campaign=accounting) |
