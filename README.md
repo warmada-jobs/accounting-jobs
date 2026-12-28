@@ -1,16 +1,16 @@
 # US Accounting & Actuarial Jobs
 
-Open accounting and actuarial roles at US employers: 179 accounting and actuarial roles at 109 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=accounting).** Last updated 2026-12-27.
+Open accounting and actuarial roles at US employers: 171 accounting and actuarial roles at 105 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=accounting).** Last updated 2026-12-28.
 
-All 179 are listed below. Browse the newest on [warmada.com/jobs/accounting](https://warmada.com/jobs/accounting?utm_source=github&utm_medium=list&utm_campaign=accounting).
+All 171 are listed below. Browse the newest on [warmada.com/jobs/accounting](https://warmada.com/jobs/accounting?utm_source=github&utm_medium=list&utm_campaign=accounting).
 
-**By city:** New York (24) · San Francisco (28) · Seattle (1) · Boston (2) · Austin (6) · Chicago (2) · Los Angeles (2) · Denver (1) · Washington, DC (2) · Atlanta (8) · Dallas (9) · Houston (2) · Remote (20) · Elsewhere in the US (72)
+**By city:** New York (22) · San Francisco (26) · Seattle (1) · Boston (2) · Austin (5) · Chicago (2) · Los Angeles (2) · Denver (1) · Washington, DC (2) · Atlanta (8) · Dallas (9) · Houston (2) · Remote (18) · Elsewhere in the US (71)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match accounting and actuarial, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (24)
+## New York (22)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -36,10 +36,8 @@ A bad listing? Email hello@warmada.com with the link.
 | [Anthropic](https://warmada.com/companies/anthropic?utm_source=github&utm_medium=list&utm_campaign=accounting) | Director, State &amp; Local Tax | New York City, NY; San Francisco, CA; Seattle, WA | Dec 15 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5511571008) · [Find the hiring manager](https://warmada.com/job/anthropic-director-state-and-local-tax-c03eacab-bee2-4cad-b13e-224795bcbe20?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [AlphaSense](https://warmada.com/companies/alphasense?utm_source=github&utm_medium=list&utm_campaign=accounting) | Accounting Manager, Internal Reporting | New York, New York, United States | Dec 15 | [Apply](https://job-boards.greenhouse.io/alphasense/jobs/8980230002) · [Find the hiring manager](https://warmada.com/job/alphasense-accounting-manager-internal-reporting-8334c491-db16-4fb1-a437-f7c872c17caa?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Spring Health](https://warmada.com/companies/spring-health?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant | New York, New York, United States | Dec 14 | [Apply](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/e2e3a15c-8423-4d71-9141-3b437e76e207) · [Find the hiring manager](https://warmada.com/job/spring-health-senior-accountant-fcc34c45-6cbd-47e0-9df2-4c243a2eae61?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Carta](https://warmada.com/companies/carta?utm_source=github&utm_medium=list&utm_campaign=accounting) | Tax Associate | San Francisco, CA; Sandy, UT; New York, NY; Seattle, WA | Dec 14 | [Apply](https://job-boards.greenhouse.io/carta/jobs/8203820003) · [Find the hiring manager](https://warmada.com/job/carta-tax-associate-3611e26f-205f-4495-bddf-36d1a08bd837?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| Stable | Controller | Remote; Denver, United States; New York City, New York, United States; San Francisco, United States | Dec 14 | [Apply](https://jobs.ashbyhq.com/stable/bb8d8da5-bc01-4611-8a87-9a8e9ce645c0) · [Find the hiring manager](https://warmada.com/job/stable-controller-803c878a-c42f-4d99-988f-712968bfb654?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
-## San Francisco (28)
+## San Francisco (26)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -69,8 +67,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [AppFolio](https://warmada.com/companies/appfolio?utm_source=github&utm_medium=list&utm_campaign=accounting) | Sr. Tax Analyst | Office Hub - Santa Barbara; Remote Hub - Denver, CO; Office Hub - San Diego, CA; Remote Hub - San Francisco, CA | Dec 15 | [Apply](https://jobs.ashbyhq.com/appfolio/d2e78f12-1e3b-4e67-8fac-1a7c23a8f7d8) · [Find the hiring manager](https://warmada.com/job/appfolio-sr-tax-analyst-f44d10e9-8cb1-4a8a-8ae0-5a389ef232e8?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Withum](https://warmada.com/companies/withum?utm_source=github&utm_medium=list&utm_campaign=accounting) | Financial Services Tax Principal | San Francisco, CA | Dec 15 | [Apply](https://withum.wd108.myworkdayjobs.com/Withum_Careers_Page/job/San-Francisco-CA/Financial-Services-Industry-Leader_2350) · [Find the hiring manager](https://warmada.com/job/withum-financial-services-tax-principal-1332aa55-bb97-4037-bff6-13046807bbb3?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | Paradigm | Controller | San Francisco, CA | Dec 14 | [Apply](https://jobs.ashbyhq.com/Paradigm/5541426c-43f4-489e-84ee-617d5f1af57c) · [Find the hiring manager](https://warmada.com/job/paradigm-controller-83f16350-d8d5-489e-af29-21bc5f615d4b?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Lyft](https://warmada.com/companies/lyft?utm_source=github&utm_medium=list&utm_campaign=accounting) | Director, Indirect Tax | San Francisco, CA | Dec 14 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8984772002?gh_jid=8984772002) · [Find the hiring manager](https://warmada.com/job/lyft-director-indirect-tax-2793b0be-b1ef-4a06-b81e-b9db086e702b?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Ramp](https://warmada.com/companies/ramp?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Revenue Accountant | San Francisco, CA | Dec 14 | [Apply](https://jobs.ashbyhq.com/ramp/7ddb6d79-41e5-42f7-8e07-c4efe69d4be0) · [Find the hiring manager](https://warmada.com/job/ramp-senior-revenue-accountant-f20b9b76-4e8d-41f8-a69a-c80f5985b722?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
 ## Seattle (1)
 
@@ -85,7 +81,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Seven AI](https://warmada.com/companies/seven-ai?utm_source=github&utm_medium=list&utm_campaign=accounting) | Sr. Manager, Accounting | Boston, MA | Dec 16 | [Apply](https://jobs.ashbyhq.com/sevenai/d86320ba-5a5e-45be-b3d6-b17ba2f925af) · [Find the hiring manager](https://warmada.com/job/seven-ai-sr-manager-accounting-4fd53d07-2288-4198-a1ab-094360367f29?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | RapDev | Accounting Manager | Boston | Dec 15 | [Apply](https://jobs.ashbyhq.com/rapdev/85d977e3-cb37-4e24-b16b-64eea91c4aea) · [Find the hiring manager](https://warmada.com/job/rapdev-accounting-manager-9b75d6b7-5dfe-4370-9ecf-c7f09e815e96?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
-## Austin (6)
+## Austin (5)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -94,7 +90,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Base Power Company](https://warmada.com/companies/base-power-company?utm_source=github&utm_medium=list&utm_campaign=accounting) | Accounts Payable | Austin, TX | Dec 16 | [Apply](https://jobs.ashbyhq.com/base-power/3e9b39f4-120b-4a5c-81c4-ce0cb95c019f) · [Find the hiring manager](https://warmada.com/job/base-power-company-accounts-payable-77c6c80d-5b58-404b-9800-f8d1cd93c1c7?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Bridgepoint Consulting](https://warmada.com/companies/bridgepoint-consulting?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant | Austin, Texas | Dec 16 | [Apply](https://jobs.ashbyhq.com/bridgepoint-consulting/cc56e57e-e4d4-4c82-bc15-f76a82e161de) · [Find the hiring manager](https://warmada.com/job/bridgepoint-consulting-senior-accountant-d46843b1-7c52-4897-8aaf-85cd20ebf82f?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Cherry Bekaert](https://warmada.com/companies/cherry-bekaert?utm_source=github&utm_medium=list&utm_campaign=accounting) | Audit Partner - Austin | Austin, TX | Dec 16 | [Apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaert/job/Austin-TX/Audit-Partner---Austin_JR101522-1) · [Find the hiring manager](https://warmada.com/job/cherry-bekaert-audit-partner-austin-2161ac38-b970-4b5e-adc2-b548764efcaa?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Rev](https://warmada.com/companies/rev?utm_source=github&utm_medium=list&utm_campaign=accounting) | Payroll &amp; Benefits Accountant | Austin, TX; Remote, USA | Dec 14 | [Apply](https://jobs.ashbyhq.com/rev/82c64830-cb40-4fcf-aa0d-9c0874001a54) · [Find the hiring manager](https://warmada.com/job/rev-payroll-and-benefits-accountant-e7fa27d6-ecaa-4223-8ea4-029ba32e3e47?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
 ## Chicago (2)
 
@@ -157,7 +152,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [RSM US](https://warmada.com/companies/rsm-us?utm_source=github&utm_medium=list&utm_campaign=accounting) | Energy Assurance Partner - Industrial Products | Houston | Dec 17 | [Apply](https://rsm.wd1.myworkdayjobs.com/RSMCareers/job/Houston/Energy-Assurance-Partner---Industrial-Products_JR122759) · [Find the hiring manager](https://warmada.com/job/rsm-us-energy-assurance-partner-industrial-products-99031410-49a2-4f51-890c-51bc21f0aa35?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Cherry Bekaert](https://warmada.com/companies/cherry-bekaert?utm_source=github&utm_medium=list&utm_campaign=accounting) | Audit Partner - Houston | Houston, TX | Dec 16 | [Apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaert/job/Houston-TX/Audit-Partner---Houston_JR101521-1) · [Find the hiring manager](https://warmada.com/job/cherry-bekaert-audit-partner-houston-2b07e76c-d21c-47c0-ae28-84c616cac300?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
-## Remote (20)
+## Remote (18)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -169,7 +164,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Meow](https://warmada.com/companies/meow?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Tax Accountant | United States | Dec 21 | [Apply](https://jobs.ashbyhq.com/meow/ff6c73d8-a7d0-45d8-8c07-de7bf4c29acb) · [Find the hiring manager](https://warmada.com/job/meow-senior-tax-accountant-12bac31e-1f7a-4298-894b-d462e10558cc?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Red Cell Partners](https://warmada.com/companies/red-cell-partners?utm_source=github&utm_medium=list&utm_campaign=accounting) | Tax Director | Remote; USA | Dec 18 | [Apply](https://job-boards.greenhouse.io/redcellpartners/jobs/5258868007) · [Find the hiring manager](https://warmada.com/job/red-cell-partners-tax-director-36fa5baf-cf6e-48b2-8495-0035529dc90f?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Clutch](https://warmada.com/companies/clutch?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant | United States | Dec 18 | [Apply](https://jobs.ashbyhq.com/withclutch/37c822f1-1872-46cf-af6a-09ee05c30a4e) · [Find the hiring manager](https://warmada.com/job/clutch-senior-accountant-32e59fb0-348c-46a0-866f-121280deb327?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Onebrief](https://warmada.com/companies/onebrief?utm_source=github&utm_medium=list&utm_campaign=accounting) | Staff Accountant | United States \| Remote | Dec 17 | [Apply](https://jobs.ashbyhq.com/onebrief/d5958677-e086-4a0c-ae21-1b528adba659) · [Find the hiring manager](https://warmada.com/job/onebrief-staff-accountant-a1f1fb33-a23f-4871-84d5-4ee3e5a6d13c?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Lyra Health](https://warmada.com/companies/lyra-health?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Actuary | United States | Dec 17 | [Apply](https://jobs.lever.co/lyrahealth/d2cfb673-b2c3-4534-97d3-79238606ba9e) · [Find the hiring manager](https://warmada.com/job/lyra-health-senior-actuary-97658cfb-b0f9-40f3-a80b-9b25c7707748?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [TeleMed2U](https://warmada.com/companies/telemed2u?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Accountant | United States | Dec 17 | [Apply](https://job-boards.greenhouse.io/telemed2u/jobs/4546923009) · [Find the hiring manager](https://warmada.com/job/telemed2u-senior-accountant-16097f23-3f66-4fac-9e35-4ff3b474826e?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [OpenLoop Health](https://warmada.com/companies/openloop-health?utm_source=github&utm_medium=list&utm_campaign=accounting) | Director, Pharmacy Accounting Operations | United States - Remote | Dec 17 | [Apply](https://jobs.ashbyhq.com/openloophealth/2c322b50-e11f-4c7f-9d30-96755c231984) · [Find the hiring manager](https://warmada.com/job/openloop-health-director-pharmacy-accounting-operations-25468725-94f6-485c-b9a4-13377b3d16bc?utm_source=github&utm_medium=list&utm_campaign=accounting) |
@@ -180,9 +174,8 @@ A bad listing? Email hello@warmada.com with the link.
 | [Ethos](https://warmada.com/companies/ethos?utm_source=github&utm_medium=list&utm_campaign=accounting) | Senior Director, Product Design and Pricing Actuary | Remote US | Dec 15 | [Apply](https://job-boards.greenhouse.io/ethoslife/jobs/8976535002) · [Find the hiring manager](https://warmada.com/job/ethos-senior-director-product-design-and-pricing-actuary-f787733b-dc69-4201-8326-7103223922f3?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Ethos](https://warmada.com/companies/ethos?utm_source=github&utm_medium=list&utm_campaign=accounting) | Staff Accountant | Remote US | Dec 14 | [Apply](https://job-boards.greenhouse.io/ethoslife/jobs/8981170002) · [Find the hiring manager](https://warmada.com/job/ethos-staff-accountant-2d853d5a-fc22-4897-b545-d8de986749f3?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | Flock | Senior Accounting Manager | Remote - USA | Dec 14 | [Apply](https://jobs.ashbyhq.com/Flock%20Safety/f82bdd54-2061-414c-abdd-6bf721fe7dfd) · [Find the hiring manager](https://warmada.com/job/flock-senior-accounting-manager-ada5e8e9-45cc-455a-bb3a-2b1ff319d271?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [Carta](https://warmada.com/companies/carta?utm_source=github&utm_medium=list&utm_campaign=accounting) | Fund Controller - SBIC | Remote, USA | Dec 14 | [Apply](https://job-boards.greenhouse.io/carta/jobs/8227870003) · [Find the hiring manager](https://warmada.com/job/carta-fund-controller-sbic-759cfc91-9ff8-47d6-b84b-be2e238a4ebc?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 
-## Elsewhere in the US (72)
+## Elsewhere in the US (71)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -257,4 +250,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Carta](https://warmada.com/companies/carta?utm_source=github&utm_medium=list&utm_campaign=accounting) | Tax Senior | Sandy, UT | Dec 14 | [Apply](https://job-boards.greenhouse.io/carta/jobs/8235001003) · [Find the hiring manager](https://warmada.com/job/carta-tax-senior-d4fcec97-2ca6-4389-8296-960d4a1098b6?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=accounting) | Manager, Tax Support (Irvine, CA or Newport Beach, CA) | Irvine, California, United States | Dec 14 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5497893008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-manager-tax-support-irvine-ca-or-newport-beach-ca-8668267f-e167-4000-ac1e-7e994ecc4d5e?utm_source=github&utm_medium=list&utm_campaign=accounting) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=accounting) | Internal Audit Senior Associate | Menlo Park, CA | Dec 14 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477154?t=gh_src=&gh_jid=8477154) · [Find the hiring manager](https://warmada.com/job/robinhood-internal-audit-senior-associate-7736c946-4e74-4c3b-a1df-5947a5b50e7e?utm_source=github&utm_medium=list&utm_campaign=accounting) |
-| [CPI Security](https://warmada.com/companies/cpi-security?utm_source=github&utm_medium=list&utm_campaign=accounting) | Entry Level Staff Accountant | Charlotte, North Carolina, United States | Dec 14 | [Apply](https://job-boards.greenhouse.io/cpisecurity/jobs/4736310006) · [Find the hiring manager](https://warmada.com/job/cpi-security-entry-level-staff-accountant-735149fa-25d0-4489-aa54-967e9b6782e3?utm_source=github&utm_medium=list&utm_campaign=accounting) |
